@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_brief/
+Disallow: /_raw/
+
+Sitemap: https://www.vouliagmenicruises.gr/sitemap.xml
